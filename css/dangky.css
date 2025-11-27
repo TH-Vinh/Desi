@@ -1,0 +1,427 @@
+/* -----------------------------------------------phần Trân------------------------------------------------------- */
+
+.head {
+    align-items: center;
+    display: flex;
+    background: #323131;
+    padding: 24px;
+    justify-content: space-between;
+}
+
+.container {
+    width: 1200px;
+    /* Điều chỉnh giá trị này tùy theo thiết kế của bạn */
+    margin: 0 auto;
+    /* Căn giữa container */
+}
+
+.imageChange {
+    height: 80px;
+    width: 160px;
+    margin-left: 36px;
+    padding-right: 50px;
+    padding-bottom: 13px;
+}
+
+.head input#search {
+    /* Sử dụng flex-grow để tự động mở rộng */
+    width: 600px;
+    /* Chiều rộng tự động */
+    height: 50px;
+    background: white;
+    font-size: 16px;
+    padding-left: 25px;
+    border-radius: 5px;
+    /* margin-right: 150px; */
+}
+
+.head .icon {
+    position: absolute;
+    top: 23%;
+    /* right: 27%; */
+    z-index: 1;
+}
+
+.icon {
+    margin-top: 1.5%;
+}
+
+.button li {
+    display: inline-block;
+    /* Để có thể sử dụng padding */
+    padding: 0 8px;
+    /* Khoảng cách giữa các mục menu */
+}
+
+.button li a {
+    border-radius: 4px;
+    color: #a2a2a2;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+
+.button i {
+    color: #a2a2a2;
+}
+
+.button li#dk {
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.button li a:hover {
+    color: white;
+}
+
+.button li#dn {
+    border-left: 1px solid #a2a2a2;
+    padding-left: 8px;
+}
+
+.content {
+    background: linear-gradient(#6b0202f3, #fd3134);
+    padding-bottom: 1px;
+    position: relative;
+    z-index: 9;
+}
+
+.content li {
+    display: inline;
+}
+
+.content li.title2 {
+    padding-left: 150px;
+    padding-right: 20px;
+    position: relative;
+    z-index: 6;
+}
+
+.content li a.title1 {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.content li a.title1:hover {
+    color: rgba(249, 249, 101, 0.829);
+}
+
+.content li.title2 ul.dropdown {
+    border-color: #1e1e1e;
+    border-style: outset;
+    background-color: #323131;
+    display: none;
+    position: absolute;
+    left: 0;
+    width: auto;
+    top: 105%;
+    /* Hiển thị menu con dưới dòng cha */
+    transform: translateX(100px);
+    /* Di chuyển menu con sang phải*/
+    transition: transform 1s ease;
+    /* Thêm hiệu ứng chuyển động */
+}
+
+.content li.title2 ul.dropdown li.dd a {
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 50px;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: block;
+}
+
+.content div.menu li {
+    position: relative;
+}
+
+.content div.menu ul.title li:hover .dropdown {
+    display: block;
+}
+
+.content div.menu ul.title li.title2 ul.dropdown li.dd a:hover {
+    color: rgb(245, 112, 134);
+}
+
+
+/*---------------------------------Form Styles----------------------------------------- */
+
+body {
+    background-image: url("https://media.istockphoto.com/id/1295114854/vi/anh/gh%E1%BA%BF-b%C3%A0nh-m%C3%A0u-%C4%91%E1%BB%8F-tr%E1%BB%91ng-r%E1%BB%97ng-c%E1%BB%A7a-m%E1%BB%99t-nh%C3%A0-h%C3%A1t-%C4%91%C3%A3-s%E1%BA%B5n-s%C3%A0ng-cho-m%E1%BB%99t-ch%C6%B0%C6%A1ng-tr%C3%ACnh.jpg?s=612x612&w=0&k=20&c=Hg316FWeiiWywKm6VaLAZbW5Hy5prn2_Do9qLvZJUdI=");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container-r {
+    max-width: 700px;
+    margin: 100px auto;
+    font-family: sans-serif;
+}
+
+.container-register {
+    background-color: #1d1919;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.register-title {
+    color: #ff0707d7;
+    /* Màu đỏ */
+    font-weight: bold;
+    /* Đậm */
+    font-size: 40px;
+}
+
+h2,
+.birthday-box label,
+.gender-box label {
+    color: #ccc;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-gap: 30px;
+}
+
+.input-container {
+    position: relative;
+    z-index: 2;
+}
+
+.input-container input[type="text"],
+.input-container input[type='password'] {
+    font-size: 20px;
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    padding: 15px 0;
+    background-color: transparent;
+    outline: none;
+}
+
+.input-container .label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: #ccc;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.input-container input[type="text"]:focus~.label,
+.input-container input[type="text"]:valid~.label,
+.input-container input[type='password']:focus~.label,
+.input-container input[type='password']:valid~.label {
+    top: -18px;
+    font-size: 16px;
+    color: #f4eaea;
+}
+
+.input-container .underline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    width: 100%;
+    background-color: #333;
+    transform: scaleX(0);
+    transition: all 0.3s ease;
+}
+
+.input-container input[type="text"]:focus~.underline,
+.input-container input[type="text"]:valid~.underline,
+.input-container input[type="password"]:focus~.underline,
+.input-container input[type="password"]:valid~.underline {
+    transform: scaleX(1);
+}
+
+.input-container input[type="text"]:valid,
+.input-container input[type="password"]:valid {
+    color: #ccc;
+}
+
+
+/*màu của chữ input*/
+
+
+/* Sửa lại vị trí của các phần tử trong lưới */
+
+.input-container:nth-child(1),
+.input-container:nth-child(2),
+.input-container:nth-child(5),
+.input-container:nth-child(6) {
+    grid-column: span 2;
+}
+
+.birthday-box {
+    grid-column: span 2;
+    color: #a2a2a2;
+}
+
+.gender-box {
+    grid-column: span 2;
+}
+
+.gender-option {
+    display: flex;
+}
+
+.gender {
+    margin-right: 20px;
+}
+
+button {
+    width: calc(100% - 20px);
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #ca2c2c;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b31500;
+}
+
+button[type="submit"] {
+    width: 600px;
+    margin: 30px;
+    /* Đặt khoảng cách 30px cho mỗi lề của nút */
+    padding: 10px 20px;
+    /* Đặt padding cho nút để tạo khoảng cách giữa nút và văn bản bên trong */
+}
+
+.navigation {
+    color: white;
+    margin-left: 230px;
+}
+
+
+/* -------------------------------------------phần khánh---------------------------------------------------- */
+
+
+/* .content-2 {
+    font-family: sans-serif;
+}
+
+footer {
+    padding: 2px;
+    width: auto;
+    background-color: #080808;
+    bottom: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-container {
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+.footer-column h3 {
+    color: red;
+    font-size: 20 px;
+    margin-bottom: 5px;
+    text-align: left;
+    padding-left: 13px;
+    padding-right: 10px;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 5px;
+    text-align: left;
+    padding-left: 12px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #f8f3f3;
+    transition: color 0.3s;
+}
+
+.footer-column.customer-care ul li {
+    color: #fff;
+}
+
+.footer-column ul li a:hover {
+    color: red;
+}
+
+.social-links {
+    padding-right: 50px;
+}
+
+.social-links {
+    display: inline;
+    margin: 0.5px;
+    text-align: center;
+}
+
+.social-links img {
+    height: 70px;
+    width: 88px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: #fff;
+    position: relative;
+}
+
+.logo {
+    margin-left: 20px;
+}
+
+.logo img {
+    height: 120px;
+    width: 160px;
+    margin-left: 36px;
+}
+
+.bank-links img {
+    height: 70px;
+    width: 70px;
+    margin-left: 15px;
+    border-radius: 80px;
+}
+
+.copyright {
+    font-size: 15px;
+}
+
+.move-right {
+    margin-left: 115px;
+}
+
+.nhkt {
+    margin-left: 50px;
+}
+
+.footer-column-social-bank h3 {
+    color: red;
+} */

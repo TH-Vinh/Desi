@@ -1,0 +1,63 @@
+/* CSS cho nút "Thêm Admin" */
+
+button {
+    background-color: #4CAF50;
+    /* Màu nền */
+    color: white;
+    /* Màu chữ */
+    padding: 10px 20px;
+    /* Khoảng cách giữa chữ và viền nút */
+    border: none;
+    /* Không có đường viền */
+    border-radius: 5px;
+    /* Đường cong viền */
+    cursor: pointer;
+    /* Con trỏ chuột thành dấu nhấp */
+    transition: background-color 0.3s;
+    /* Hiệu ứng chuyển đổi màu nền */
+}
+
+
+/* Hover effect */
+
+button:hover {
+    background-color: #45a049;
+    /* Màu nền khi di chuột qua */
+}
+
+
+/* ------------------------------- */
+
+.ph {
+    color: #333;
+    margin-bottom: 10px;
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+    margin-left: 50px;
+}
+
+table {
+    width: 95%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table,
+th,
+td {
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}

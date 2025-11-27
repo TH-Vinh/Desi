@@ -1,0 +1,113 @@
+ 
+ /* -------------------------------------------phần khánh---------------------------------------------------- */
+ 
+ .content-2 {
+     font-family: sans-serif;
+ }
+ 
+ footer {
+     background-color: #1f1f1f;
+     padding: 20px 0;
+ }
+ 
+ .footer-container {
+     display: flex;
+     justify-content: space-between;
+ }
+ 
+ .footer-column {
+     flex: 1;
+     text-align: center;
+ }
+ 
+ .footer-column h3 {
+     color: red;
+     font-size: 20 px;
+     margin-bottom: 5px;
+     text-align: left;
+     padding-left: 13px;
+ }
+ 
+ .footer-column ul {
+     list-style-type: none;
+     padding: 0;
+ }
+ 
+ .footer-column ul li {
+     margin-bottom: 5px;
+     text-align: left;
+     padding-left: 15px;
+ }
+ 
+ .footer-column ul li a {
+     text-decoration: none;
+     color: #f8f3f3;
+     transition: color 0.3s;
+ }
+ 
+ .footer-column.customer-care ul li {
+     color: #fff;
+ }
+ 
+ .footer-column ul li a:hover {
+     color: red;
+ }
+ 
+ .social-links {
+     padding-right: 50px;
+ }
+ 
+ .social-links {
+     display: inline;
+     margin: 0.5px;
+     text-align: center;
+ }
+ 
+ .social-links img {
+     height: 70px;
+     width: 88px;
+ }
+ 
+ .footer-bottom {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     padding: 20px;
+     color: #fff;
+     position: relative;
+ }
+ 
+ .logo {
+     margin-left: 20px;
+ }
+ 
+ .logo img {
+     height: 80px;
+     width: 120px;
+     margin-left: 36px;
+ }
+ 
+ .bank-links img {
+     height: 70px;
+     width: 70px;
+     margin-left: 15px;
+     border-radius: 10%;
+ }
+ 
+ .copyright {
+     /* Style your copyright text here */
+     font-size: 15px;
+ }
+ 
+ .nhkt {
+     margin-left: 50px;
+ }
+ 
+ .footer-column-social-bank h3 {
+     color: red;
+ }
+ 
+ .copyright a {
+     color: white;
+     text-decoration: none;
+ }

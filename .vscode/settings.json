@@ -1,0 +1,15 @@
+{
+    "php-intellisense.trace.server": "off",
+    "php.files.exclude": [
+        
+
+    ],
+    "cSpell.words": [
+        "Đăng",
+        "nhập",
+        "phim",
+        "Trangdangky",
+        "trangdangnhap"
+    ],
+    "files.autoSave": "afterDelay"
+}
